@@ -1,0 +1,39 @@
+/* إعدادات الخلفية */
+body {
+    background-color: #121212; /* لون داكن مريح للعين */
+    color: #00ffcc; /* لون نيون مائل للأخضر/الأزرق */
+    font-family: 'Courier New', Courier, monospace; /* خط يشبه الساعات الرقمية */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* حاوية الساعة */
+.clock-container {
+    display: flex;
+    align-items: baseline;
+    background-color: #1e1e1e;
+    padding: 30px 50px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 255, 204, 0.1); /* تأثير إضاءة خفيف خلف الساعة */
+    border: 1px solid #333;
+}
+
+/* تنسيق الأرقام */
+.time {
+    font-size: 6rem;
+    font-weight: bold;
+    letter-spacing: 5px;
+    text-shadow: 0 0 20px rgba(0, 255, 204, 0.5); /* توهج الأرقام */
+}
+
+/* تنسيق AM/PM */
+.ampm {
+    font-size: 2rem;
+    margin-left: 20px;
+    color: #888;
+    text-transform: uppercase;
+    font-weight: bold;
+}
